@@ -1,0 +1,22 @@
+
+body {
+  padding: 0;
+  margin: 0;
+  background: #0a090b;
+}
+
+h1, h2 {
+  font-family: var(--font-edge);
+  color: white;
+  filter: drop-shadow(#FF017F 2px 2px 2px );
+}
+
+p {
+  font-family: var(--font-gastroe);
+  font-size: 25px;
+  color: white;
+}
+
+link {
+  color: white;
+}
